@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mushaf — Lecteur sombre (Prototype)</title>
+  <link rel="stylesheet" href="css/mushaf-dark.css">
+</head>
+<body dir="rtl" class="dark">
+  <div class="app">
+    <header class="topbar">
+      <div class="title">المصحف — Mushaf</div>
+      <div class="controls">
+        <label for="surahSelect">السورة</label>
+        <select id="surahSelect"></select>
+        <button id="prevBtn" title="Page précédente">‹</button>
+        <button id="nextBtn" title="Page suivante">›</button>
+        <button id="audioBtn" title="Play / Stop récitation">🔊</button>
+      </div>
+    </header>
+
+    <main class="book-area">
+      <div id="book" class="book">
+        <div id="leftPage" class="page left"></div>
+        <div id="rightPage" class="page right"></div>
+      </div>
+      <div id="status" class="status">Chargement…</div>
+    </main>
+
+    <footer class="foot">
+      <small>Prototype — intègre le texte arabe depuis l'API <code>alquran.cloud</code>.</small>
+    </footer>
+  </div>
+
+<script src="js/book.js"></script>
+</body>
+</html>
